@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio - CASA DAS PIZZAS CANOINHAS</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Caso o style.css não tenha isso, aqui vai um estilo básico para os botões */
+        .btn-pedir {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 20px;
+            background-color: #e63946;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+
+        .btn-pedir:hover {
+            background-color: #b71c1c;
+        }
+
+        .item {
+            text-align: center;
+            background: #fff;
+            padding: 15px;
+            margin: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .item img {
+            width: 220px;
+            height: 220px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+    <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+    <header>
+        <nav>
+            <h1 class="logo">CASA DAS PIZZAS CANOINHAS</h1>
+            <ul class="menu">
+                <li><a href="index.html" class="ativo">Home</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="cardapio.html">Cardápio</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="conteudo">
+        <section class="pagina">
+            <h2>Nosso Cardápio</h2>
+            <div class="cardapio-lista">
+                <div class="item">
+                    <img src="imagens/cardapiomussa.webp" alt="Pizza de Mussarela">
+                    <h3>Pizza Mussarela</h3>
+                    <p>Molho de tomate, mussarela, orégano.</p>
+                    <span>R$ 35,00</span><br>
+                    <button class="btn-pedir">Pedir Agora</button>
+                </div>
+
+                <div class="item">
+                    <img src="imagens/calabresa.webp" alt="Pizza Calabresa">
+                    <h3>Pizza Calabresa</h3>
+                    <p>Molho de tomate, mussarela, calabresa, cebola.</p>
+                    <span>R$ 38,00</span><br>
+                    <button class="btn-pedir">Pedir Agora</button>
+                </div>
+
+                <div class="item">
+                    <img src="imagens/portu.webp" alt="Pizza Portuguesa">
+                    <h3>Pizza Portuguesa</h3>
+                    <p>Molho de tomate, mussarela, presunto, ovo, cebola, azeitona.</p>
+                    <span>R$ 42,00</span><br>
+                    <button class="btn-pedir">Pedir Agora</button>
+                </div>
+
+                <div class="item">
+                    <img src="imagens/4queijos.webp" alt="Pizza 4 Queijos">
+                    <h3>Pizza 4 Queijos</h3>
+                    <p>Molho de tomate, mussarela, presunto, queijo ralado, ricota, cheddar.</p>
+                    <span>R$ 50,00</span><br>
+                    <button class="btn-pedir">Pedir Agora</button>
+                </div>
+
+                <div class="item">
+                    <img src="imagens/frango.webp" alt="Pizza Frango com Catupiry">
+                    <h3>Pizza Frango com Catupiry</h3>
+                    <p>Molho de tomate, mussarela, frango, catupiry, cebola, azeitona.</p>
+                    <span>R$ 48,00</span><br>
+                    <button class="btn-pedir">Pedir Agora</button>
+                </div>
+
+                <div class="item">
+                    <img src="imagens/branco.jpg" alt="Pizza chocolate branco morango">
+                    <h3>Pizza chocolate branco com morango</h3>
+                    <p>Chocolate branco, morango.</p>
+                    <span>R$ 38,00</span><br>
+                    <button class="btn-pedir">Pedir Agora</button>
+                </div>
+
+                <div class="item">
+                    <img src="imagens/preto.jpg" alt="Pizza chocolate preto com morango">
+                    <h3>Pizza chocolate preto com morango</h3>
+                    <p>Chocolate preto, morango.</p>
+                    <span>R$ 38,00</span><br>
+                    <button class="btn-pedir">Pedir Agora</button>
+                </div>
+
+                <div class="item">
+                    <img src="imagens/abacaxi.webp" alt="Pizza de abacaxi">
+                    <h3>Pizza de Abacaxi</h3>
+                    <p>Molho de tomate, abacaxi.</p>
+                    <span>R$ 35,00</span><br>
+                    <button class="btn-pedir">Pedir Agora</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 CASA DAS PIZZAS CANOINHAS - Todos os direitos reservados</p>
+        <p>Siga-nos: 
+            <a href="https://www.facebook.com/Casadaspizza1">Facebook</a> /
+            <a href="https://www.instagram.com/casadaspizzas_oficial">Instagram</a> /
+            <a href="https://wa.me/5547996312284">WhatsApp</a>
+        </p>
+    </footer>
+
+    <script>
+        // Exemplo de ação ao clicar em "Pedir Agora"
+        const botoes = document.querySelectorAll('.btn-pedir');
+        botoes.forEach(botao => {
+            botao.addEventListener('click', () => {
+                alert('🍕 Pedido adicionado! Um atendente entrará em contato pelo WhatsApp.');
+            });
+        });
+    </script>
+</body>
+</html>
+
+
